@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile - Tanzanite Chat</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar"></div>
+
+  <div class="container" style="text-align: center;">
+    <h1>Profile Yangu</h1>
+    <img id="profileImage" src="images/default-profile.png" alt="Profile" style="width: 150px; border-radius: 50%; border: 2px solid gold;">
+    <h2 id="profileName"></h2>
+    <p><strong>Email / Username:</strong> <span id="profileEmail"></span></p>
+    <!-- Tutaongeza button ya kubadilisha picha baadaye -->
+  </div>
+
+  <script src="js/profile.js"></script>
+  <script>
+    fetch("components/navbar.html")
+      .then(res => res.text())
+      .then(data => {
+        document.getElementById("navbar").innerHTML = data;
+      });
+  </script>
+</body>
+</html>

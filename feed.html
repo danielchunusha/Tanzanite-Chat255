@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feed - Tanzanite Chat</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .post-box {
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+
+    .post-box h3 {
+      color: gold;
+      margin-bottom: 10px;
+    }
+
+    .post-content {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .btn-small {
+      padding: 5px 12px;
+      font-size: 13px;
+      margin-right: 10px;
+    }
+
+    .comment-section {
+      margin-top: 10px;
+    }
+
+    .comment {
+      font-size: 14px;
+      color: #fefce8;
+      margin-left: 10px;
+      padding-left: 10px;
+      border-left: 2px solid gold;
+    }
+  </style>
+</head>
+<body>
+<div id="navbar"></div>
+
+  <div class="container">
+    <h1>Karibu kwenye Feed</h1>
+
+    <form id="postForm">
+      <textarea id="postText" placeholder="Andika kitu..." rows="4" style="width: 100%; padding: 10px; border-radius: 8px;"></textarea><br /><br />
+      <button type="submit" class="btn">Chapisha</button>
+    </form>
+
+    <div id="feedPosts" style="margin-top: 30px;"></div>
+  </div>
+
+  <script src="js/feed.js"></script>
+  <script>
+  fetch("components/navbar.html")
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById("navbar").innerHTML = data;
+    });
+</script>
+
+</body>
+</html>
